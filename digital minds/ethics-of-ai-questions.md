@@ -8,6 +8,8 @@
 
 **Format:** hybrid, online in the SRC channels and in person at SCCS 2407. Opt in to Singularity Reading Club at #start-here.
 
+**Groups:** if enough people come (roughly 8 or more), split into three groups, one each for 2.4, 2.7 and 2.8. Online people can form their own group, or one per section if there are enough of them. Each group takes 3 or 4 questions from its section, then everyone comes back together. Each group shares its strongest answer and one unresolved disagreement, then the whole room takes on the "Across sections" questions. If attendance is small, stay as one group and go section by section.
+
 These are open questions, not a quiz. Quotes are from the current SEP revision, with subsection numbers. Section numbers differ in the older 2020 version of the entry, so read the current one.
 
 ---
